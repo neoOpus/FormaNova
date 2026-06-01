@@ -15,7 +15,7 @@
     "ts-node": "^10",
     "typescript-eslint": "^7.17.0",
     "typescript": "^5.0.4",
-    "vitest": "^2.0.2"
+    "vitest": "^4.1.8"
   },
   "dependencies": {
     "@liquidmetal-ai/raindrop-framework": "^0.0.1"
